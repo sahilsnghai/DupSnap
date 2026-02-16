@@ -1,0 +1,160 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   ██████╗ ██╗   ██╗██████╗ ███████╗███╗   ██╗ █████╗ ██████╗║
+║   ██╔══██╗██║   ██║██╔══██╗██╔════╝████╗  ██║██╔══██╗██╔══██╗
+║   ██║  ██║██║   ██║██████╔╝███████╗██╔██╗ ██║███████║██████╔╝
+║   ██║  ██║██║   ██║██╔═══╝ ╚════██║██║╚██╗██║██╔══██║██╔═══╝ ║
+║   ██████╔╝╚██████╔╝██║     ███████║██║ ╚████║██║  ██║██║     ║
+║   ╚═════╝  ╚═════╝ ╚═╝     ╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝     ║
+║                                                              ║
+║              Snap away your duplicate images 📸              ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+🚀 QUICK START GUIDE
+════════════════════════════════════════════════════════════════
+
+📦 STEP 1: INSTALL DUPSNAP
+────────────────────────────────────────────────────────────────
+
+Option A: Standard Install (Recommended)
+-----------------------------------------
+1. Open Terminal/Command Prompt
+2. Navigate to the dupsnap folder:
+   
+   cd path/to/dupsnap
+
+3. Install:
+   
+   pip install .
+
+4. Done! ✅
+
+
+Option B: User Install (No Admin Required)
+-------------------------------------------
+If you don't have admin permissions:
+
+   pip install --user .
+
+
+⚙️ STEP 2: VERIFY INSTALLATION
+────────────────────────────────────────────────────────────────
+
+Check if DupSnap is installed correctly:
+
+   dupsnap --version
+
+Expected output:
+   DupSnap v1.0 - Duplicate Image Finder
+
+
+🎯 STEP 3: USE DUPSNAP
+────────────────────────────────────────────────────────────────
+
+Basic Usage:
+------------
+   dupsnap folder1 folder2 folder3
+
+Custom output folder:
+---------------------
+   dupsnap folder1 folder2 -o my_duplicates
+
+Adjust similarity (0-64, default 5):
+------------------------------------
+   dupsnap folder1 folder2 -t 10
+
+Full example:
+-------------
+   dupsnap "C:\Photos\2023" "C:\Photos\2024" -o "C:\Duplicates" -t 5
+
+
+📖 COMMAND OPTIONS
+────────────────────────────────────────────────────────────────
+
+  dupsnap [folders...] [options]
+
+  folders              One or more folders to scan (required)
+  -o, --output FOLDER  Where to move duplicates (default: duplicates)
+  -t, --threshold N    Similarity 0-64 (default: 5)
+  -h, --help          Show help message
+  -v, --version       Show version number
+
+
+🔍 THRESHOLD GUIDE
+────────────────────────────────────────────────────────────────
+
+  0  = Only exact visual matches
+  5  = Very similar (recommended, default)
+  10 = Moderately similar
+  15 = Loosely similar (may have false positives)
+
+
+💡 EXAMPLES
+────────────────────────────────────────────────────────────────
+
+Example 1: Scan two folders
+----------------------------
+   dupsnap ~/Pictures/2023 ~/Pictures/2024
+
+
+Example 2: Custom duplicates folder
+------------------------------------
+   dupsnap ./photos ./backup -o ./removed_dups
+
+
+Example 3: Strict matching
+---------------------------
+   dupsnap folder1 folder2 -t 3
+
+
+Example 4: Windows paths with spaces
+-------------------------------------
+   dupsnap "C:\My Photos\Vacation" "D:\Backup" -o "C:\Duplicates"
+
+
+🐛 TROUBLESHOOTING
+────────────────────────────────────────────────────────────────
+
+Problem: "dupsnap: command not found"
+Solution: 
+   1. Reinstall with --user flag:
+      pip install --user .
+   
+   2. Add Python Scripts to PATH (see INSTALL.md)
+
+
+Problem: "Permission denied"
+Solution:
+   Windows: Run Command Prompt as Administrator
+   Linux/Mac: Use --user flag or sudo
+
+
+Problem: "Module not found"
+Solution:
+   pip install --force-reinstall .
+
+
+📚 MORE HELP
+────────────────────────────────────────────────────────────────
+
+→ Full documentation: README.md
+→ Installation guide: INSTALL.md
+→ Get help: dupsnap --help
+
+
+🎉 SUCCESS!
+────────────────────────────────────────────────────────────────
+
+You can now use DupSnap from anywhere on your system!
+
+Example workflow:
+   cd ~/Pictures
+   dupsnap ./2023 ./2024 -o duplicates
+   
+All duplicates will be safely moved to the 'duplicates' folder.
+
+
+═══════════════════════════════════════════════════════════════
+
+Happy deduplicating! 📸✨

@@ -1,0 +1,10 @@
+README.md
+setup.py
+dupsnap/__init__.py
+dupsnap/cli.py
+dupsnap.egg-info/PKG-INFO
+dupsnap.egg-info/SOURCES.txt
+dupsnap.egg-info/dependency_links.txt
+dupsnap.egg-info/entry_points.txt
+dupsnap.egg-info/requires.txt
+dupsnap.egg-info/top_level.txt
